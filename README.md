@@ -1,5 +1,6 @@
 # Hi, I'm Devshree 👋
 **Python Developer** · Mumbai, India
+
 I build practical Python applications with clean APIs, automated tests, and clear documentation.
 
 ## 🔧 Tech I use
