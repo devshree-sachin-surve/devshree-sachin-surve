@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Devshree 👋
+**Python Developer** · Mumbai, India
+I build practical Python applications with clean APIs, automated tests, and clear documentation.
 
-<!--
-**devshree-sachin-surve/devshree-sachin-surve** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔧 Tech I use
+Python · FastAPI · Flask · SQL · Git · GitHub Actions · pytest
 
-Here are some ideas to get you started:
+## 🚀 Featured projects
+- *Coming soon — building my flagship Python projects*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Reach me
+[LinkedIn](https://www.linkedin.com/in/devshree-sachin-surve) · devshree.s.surve@gmail.com
+Open to internships: Python / Backend Development
