@@ -10,6 +10,7 @@ Python · FastAPI · Flask · SQL · Git · GitHub Actions · pytest
 
 ## 📫 Reach me
 [LinkedIn](https://www.linkedin.com/in/devshree-sachin-surve) · 
+
 devshree.s.surve@gmail.com
 
 Open to internships: Python / Backend Development
